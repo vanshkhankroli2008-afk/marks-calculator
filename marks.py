@@ -4,4 +4,4 @@ physics = int(input("Physics marks: "))
 english = int(input("English marks: "))
 hindi = int(input("Hindi marks:"))
 total = maths + physics + english + hindi        # Python does the adding
-print("Total:", total)
+print(name, "your total is:", total)
